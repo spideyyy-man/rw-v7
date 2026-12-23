@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Cuts the looping clips in assets/clips from the school's own films, and gives every clip and photo a section colour taken
-// from the picture itself.   node lab/clips.mjs [id ...]   (no id: all; "tones": colours only). Needs ffmpeg and ../node_modules/sharp.
+// from the picture itself.   node lab/clips.mjs [id ...]   (no id: all; "tones": colours only). Needs ffmpeg and the school films in ../rightway-media-library.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { execFile } from 'node:child_process'; import { promisify } from 'node:util'; import sharp from 'sharp';
 const run = promisify(execFile), ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), SRC = path.resolve(ROOT, '../rightway-media-library/source_videos'), OUT = path.join(ROOT, 'assets/clips');
 const file = path.join(ROOT, 'lab/clips.json'), clips = JSON.parse(fs.readFileSync(file)), want = process.argv.slice(2), FADE = 0.2;

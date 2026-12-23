@@ -1,5 +1,5 @@
 // The header fits at every width, in both languages: node lab/header.cjs
-const { chromium } = require('D:/RW/node_modules/playwright-core');
+const { chromium } = require('playwright-core');
 (async () => { const b = await chromium.launch({ channel: 'chrome' }), t0 = Date.now(); let bad = 0;
   await Promise.all(['en', 'ta'].map(async (l) => { const p = await b.newPage(); await p.goto('http://localhost:5100/404.html?lang=' + l, { waitUntil: 'domcontentloaded' });
     for (const w of [320, 360, 379, 390, 430, 599, 600, 820, 1219, 1220, 1280, 1366, 1439, 1440, 1920]) {

@@ -1,5 +1,5 @@
 // Films the Home opening as a first-time visitor sees it: node lab/intro.shot.cjs [out.jpg]
-const { chromium } = require('../../node_modules/playwright-core'), fs = require('fs'), path = require('path');
+const { chromium } = require('playwright-core'), fs = require('fs'), path = require('path');
 (async () => {
   const out = process.argv[2] || path.join(require('os').tmpdir(), 'rw5-shots', 'intro.jpg'), b = await chromium.launch({ channel: 'chrome', args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] });
   const p = await b.newPage({ viewport: { width: 1280, height: 720 } }), cdp = await p.context().newCDPSession(p), fr = [];

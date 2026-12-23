@@ -2,7 +2,7 @@
 // Look at a page as a person does: real GPU, real scrolling. One browser runs at a time (lock files), so several people can use it.
 // node lab/shot.cjs <page> [--at 0,25,50,100 (percent)] [--y 0,900] [--sel "#id"] [--vp d|m|t|w] [--reduced] [--lang ta] [--wait 700] [--out dir] [--single]
 // Writes one contact sheet (or --single files) and prints console errors, failed requests, horizontal overflow, small text and frame time.
-const { chromium } = require('D:/RW/node_modules/playwright-core'), sharp = require('D:/RW/node_modules/sharp'), fs = require('fs'), path = require('path'), os = require('os');
+const { chromium } = require('playwright-core'), sharp = require('sharp'), fs = require('fs'), path = require('path'), os = require('os');
 const A = process.argv.slice(2), page0 = A[0], opt = (n, d) => { const i = A.indexOf('--' + n); return i < 0 ? d : A[i + 1]; }, has = (n) => A.includes('--' + n);
 const VP = { d: [1366, 640], w: [1920, 950], t: [820, 1180], m: [390, 760], s: [320, 640] }, vp = opt('vp', 'd'), [W, H] = VP[vp];
 const LOCK = path.join(os.tmpdir(), 'rw5-shot'); fs.mkdirSync(LOCK, { recursive: true });

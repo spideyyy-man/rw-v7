@@ -3,16 +3,19 @@
 Nine pages, plus privacy and "page not found". Plain HTML, CSS and JavaScript; no framework.
 
 ## Run it
-From `D:\RW`:
+You need Node 22 or newer, and Google Chrome for the tests. In this folder:
 
-    node .claude/skills/scroll-craft/scripts/serve.mjs --root v7 --port 5100
-
-Or, with only this folder, run `npx serve -l 5100` inside it.
+    npm install        # once; only the tests and screenshots need it
+    npm start          # serves the site on this computer
 
 Then open http://localhost:5100/. Useful endings for an address: `?lang=ta` (Tamil), `?intro=1` (replay the Home opening).
 
+## Work on it
+Work on the `dev` branch and open a pull request into `main`. Pushing does not update the live site: the owner deploys it.
+Use only real photos and films of this school. No children's names, and no invented facts, figures or quotes.
+
 ## Change a fact
-Every school fact is in `school.json`. Edit it, then run `node lab/build.mjs` from `v7`.
+Every school fact is in `school.json`. Edit it, then run `npm run build`.
 
 - `{ "value": "English", "ta": "Tamil" }` gives a fact in both languages.
 - `null` shows a "To be confirmed" label on the site.
@@ -20,7 +23,7 @@ Every school fact is in `school.json`. Edit it, then run `node lab/build.mjs` fr
 
 **Fees:** `admissions.feeTable` in `school.json` is `null`, so the site tells parents to ask the office. Put the real figures there, in the shape of `lab/fees.sample.json`, and a fee table appears. The figures in that sample file are made up and are never published.
 
-Page text is in `src/pages/`; the header and footer are in `src/layout.html`. Never edit the `.html` files directly in `v7/`: the build overwrites them. Tamil sits beside the English in `data-ta="..."`.
+Page text is in `src/pages/`; the header and footer are in `src/layout.html`. Never edit the `.html` files in the main folder: the build overwrites them. Commit the rebuilt files with your change. Tamil sits beside the English in `data-ta="..."`.
 
 ## Connect the enquiry form
 There is no server yet. The form opens WhatsApp with the message filled in, and never claims that an enquiry was received.
@@ -37,11 +40,11 @@ These lists in `school.json` are empty, and nothing shows on the site until you 
 A quote needs the parent's written permission. A wrong date, or a quote without `"consent": true`, stops the build and says why. The entries above only show the shape.
 
 ## The film
-Every moving picture is cut from the school's own films. `lab/clips.json` lists each clip: film, start, end, speed, crop, caption, description. `node lab/clips.mjs <id>` cuts one again (needs ffmpeg and `../rightway-media-library`), then takes each section's colour from its picture. To choose a colour by eye, give the clip a `"hue"` (0 to 360).
+Every moving picture is cut from the school's own films. `lab/clips.json` lists each clip: film, start, end, speed, crop, caption, description. `node lab/clips.mjs <id>` cuts one again (needs ffmpeg and the school's original films in `../rightway-media-library`, which are not in this repo; ask the owner), then takes each section's colour from its picture. To choose a colour by eye, give the clip a `"hue"` (0 to 360).
 A visitor can pause any clip. With reduced motion or data saving switched on, clips wait for the play button.
 
 ## Test it
-With the server running, from `v7`:
+With the server running, in a second terminal (`npm test` runs them all):
 
     node lab/e2e.cjs                 # every page; add --only pages,links,calm,film,tools,keys,tamil,forms for part of it
     node lab/header.cjs              # header fits at 15 widths, English and Tamil
@@ -57,4 +60,4 @@ With the server running, from `v7`:
 - Have a native writer check the Tamil, and an Arabic teacher check the verse and Arabic words on Islamic Education.
 - Have the privacy page reviewed by a lawyer, and keep a written record of consent for the children shown.
 - Tell the web host to use `404.html` for missing pages.
-- Upload everything except `lab/`, `src/`, `school.json`, `CONTRACT.md` and this file.
+- Upload everything except `lab/`, `src/`, `node_modules/`, `school.json`, `package.json`, `package-lock.json`, `CONTRACT.md` and this file.

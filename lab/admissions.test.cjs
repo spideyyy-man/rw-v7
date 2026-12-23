@@ -1,5 +1,5 @@
 // Drives the enquiry form: errors, phone formats, the WhatsApp hand-over, and a backend that works, fails and refuses.   node lab/admissions.test.cjs
-const { chromium } = require('D:/RW/node_modules/playwright-core'), assert = require('assert');
+const { chromium } = require('playwright-core'), assert = require('assert');
 (async () => {
   const b = await chromium.launch({ channel: 'chrome' });
   const open = async (endpoint) => {

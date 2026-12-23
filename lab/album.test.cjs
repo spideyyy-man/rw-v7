@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Album filters and viewer, driven like a person.   node lab/album.test.cjs [screenshot dir]
-const { chromium } = require('D:/RW/node_modules/playwright-core'), assert = require('assert'), fs = require('fs'), path = require('path'), os = require('os');
+const { chromium } = require('playwright-core'), assert = require('assert'), fs = require('fs'), path = require('path'), os = require('os');
 const LOCK = path.join(os.tmpdir(), 'rw5-shot'), out = process.argv[2]; fs.mkdirSync(LOCK, { recursive: true });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function lock() { for (;;) { for (const k of [0, 1]) { const f = path.join(LOCK, String(k)); try { fs.writeFileSync(f, String(process.pid), { flag: 'wx' }); return f; } catch { try { if (Date.now() - fs.statSync(f).mtimeMs > 120000) fs.unlinkSync(f); } catch {} } } await sleep(400); } }

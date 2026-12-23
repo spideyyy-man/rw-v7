@@ -1,7 +1,7 @@
 # Rightway v7: how the site is put together
 
 Static HTML, CSS and ES modules. `src/pages/<page>.html` + `src/layout.html` → `<page>.html` with `node lab/build.mjs [page]`.
-**Never edit a built `*.html` in the root.** Served at http://localhost:5100 (`node .claude/skills/scroll-craft/scripts/serve.mjs --root v7 --port 5100` from D:\RW).
+**Never edit a built `*.html` in the root.** Served at http://localhost:5100 (`npm start`).
 
 ## The idea
 The school's own film supplies the movement, and each section takes its colour from its own picture. There are no 3D scenes: they never matched the footage. The mark's four strokes still stand for the four pillars; that is our visual device, so never write it on the site as fact.

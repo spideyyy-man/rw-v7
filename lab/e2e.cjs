@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Whole-site check: node v7/lab/e2e.cjs [--base http://localhost:5100/] [--only pages,links,calm,film,keys,forms,tamil]
+// Whole-site check: node lab/e2e.cjs [--base http://localhost:5100/] [--only pages,links,calm,film,keys,forms,tamil]
 // Pages run a few at a time in one browser; everything is reported, exit 1 on any failure.
-const { chromium } = require('D:/RW/node_modules/playwright-core'), fs = require('fs'), path = require('path');
+const { chromium } = require('playwright-core'), fs = require('fs'), path = require('path');
 const A = process.argv.slice(2), opt = (n, d) => { const i = A.indexOf('--' + n); return i < 0 ? d : A[i + 1]; };
 const BASE = opt('base', 'http://localhost:5100/'), only = opt('only'), ROOT = path.resolve(__dirname, '..');
 const NINE = ['index', 'about', 'academics', 'islamic-education', 'extracurricular', 'life-skills', 'admissions', 'album', 'campus-tour'], ALL = [...NINE, 'privacy', '404'];

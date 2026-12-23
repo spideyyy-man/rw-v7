@@ -1,0 +1,14 @@
+{
+  "name": "rightway-website",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node lab/serve.mjs",
+    "build": "node lab/build.mjs",
+    "test": "node lab/test.data.mjs && node lab/header.cjs && node lab/admissions.test.cjs && node lab/album.test.cjs && node lab/e2e.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.0",
+    "sharp": "^0.35.5"
+  }
+}
