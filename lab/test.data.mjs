@@ -1,0 +1,11 @@
+// School news typed into school.json shows up, and mistakes stop the build.   node lab/test.data.mjs
+import fs from 'node:fs'; import path from 'node:path'; import assert from 'node:assert'; import { fileURLToPath } from 'node:url'; import { spawnSync } from 'node:child_process';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), dir = fs.mkdtempSync(path.join(ROOT, 'lab/.t-')), real = JSON.parse(fs.readFileSync(path.join(ROOT, 'school.json')));
+const build = (extra) => { fs.writeFileSync(path.join(dir, 's.json'), JSON.stringify({ ...real, ...extra })); const r = spawnSync(process.execPath, ['lab/build.mjs', '--school', path.relative(ROOT, path.join(dir, 's.json')), '--out', path.relative(ROOT, dir)], { cwd: ROOT, encoding: 'utf8' }); return { ok: r.status === 0, err: r.stderr, page: (n) => fs.readFileSync(path.join(dir, n + '.html'), 'utf8') }; };
+try {
+  const none = build({ notices: [], calendar: [], quotes: [], transport: { ...real.transport, routes: [] } }); assert(none.ok, none.err);
+  for (const n of ['index', 'admissions']) assert(!/id="calendar"|class="notice|class="section quotes|<x-/.test(none.page(n)), n + ': empty lists print nothing');
+  const some = build({ notices: [{ value: 'Holiday <Friday>', ta: 'விடுமுறை', until: '2099-01-01' }], calendar: [{ date: '2099-02-03', value: 'Later' }, { date: '2099-01-02', value: 'Sooner' }], quotes: [{ value: 'Good school', who: 'Parent', consent: true }], transport: { ...real.transport, routes: [{ value: 'Route A', leaves: '8:00', term: 1500 }] } }); assert(some.ok, some.err);
+  const h = some.page('index'), a = some.page('admissions'); assert(h.includes('Holiday &lt;Friday') && h.includes('data-until="2099-01-01"')); assert(h.indexOf('Sooner') > 0 && h.indexOf('Sooner') < h.indexOf('Later'), 'dates in order'); assert(h.includes('Good school') && a.includes('Route A') && a.includes('₹1,500'));
+  assert(!build({ notices: [{ value: 'x', until: '1 Jan' }] }).ok, 'a bad date stops the build'); assert(!build({ quotes: [{ value: 'x', who: 'y' }] }).ok, 'a quote without consent stops the build'); console.log('school data: all good');
+} finally { fs.rmSync(dir, { recursive: true, force: true }); }

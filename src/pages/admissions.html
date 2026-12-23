@@ -1,0 +1,160 @@
+<!--{"title":"Admissions · Rightway Matriculation School, Madurai","desc":"Admissions for LKG to Grade 10 at Rightway Matriculation School, Avaniyapuram, Madurai. Send an enquiry, plan a visit or call the office.","tone":"white"}-->
+<section class="adm-hero" data-tone="white">
+  <div class="wrap adm-hero__grid">
+    <div class="adm-hero__text">
+      <h1 class="hero-type" data-ta="சேர்க்கை">Admissions</h1>
+      <p class="lede" data-ta="ரைட்வே பள்ளியில் LKG முதல் 10ஆம் வகுப்பு வரை. விசாரணை அனுப்புங்கள்; உங்கள் குழந்தைக்கு ஏற்ற வகுப்பைக் கண்டறிய அலுவலகம் உதவும்.">LKG to Grade 10 at Rightway. Send an enquiry and the school office will help you find the right class for your child.</p>
+      <p class="cluster"><a class="btn" href="#enquiry"><span data-ta="விசாரணை அனுப்புக">Send an enquiry</span> <x-icon n="down"></a> <a class="btn btn--ghost" href="tel:{{school.tel}}"><x-icon n="phone"> {{school.phone}}</a></p>
+    </div>
+    <x-photo id="v02-drone-steps-children" class="adm-hero__photo" sizes="(min-width:900px) 48vw, 100vw" eager>
+  </div>
+  <div class="wrap">
+    <dl class="adm-facts">
+      <div><dt data-ta="வகுப்புகள்">Classes</dt><dd data-ta="LKG முதல் 10ஆம் வகுப்பு வரை">{{school.classes}}</dd></div>
+      <div><dt data-ta="பாடத்திட்டம்">Curriculum</dt><dd data-ta="தமிழ்நாடு மெட்ரிகுலேஷன்">{{school.curriculum}}</dd></div>
+      <div><dt data-ta="பள்ளி நேரம்">School hours</dt><dd>{{school.hours}}</dd></div>
+      <div><dt data-ta="சேர்க்கைத் தேதிகள்">Admission dates</dt><dd><x-fact k="admissions.dates"></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="enquiry" data-tone="grey" aria-labelledby="enq-h">
+  <div class="wrap enq">
+    <div class="enq__intro stack">
+      <h2 id="enq-h" data-ta="சேர்க்கை விசாரணை">Admission enquiry</h2>
+      <p class="lede" data-wa-only data-ta="உங்கள் விவரங்களுடன் வாட்ஸ்அப் திறக்கும். அங்கே அனுப்பு என்பதை அழுத்தினால் செய்தி பள்ளி அலுவலகத்தை அடையும்.">WhatsApp opens with your details filled in. Press send there and the message reaches the school office.</p>
+      <p class="lede" data-api-only hidden data-ta="உங்கள் விவரங்கள் பள்ளி அலுவலகத்துக்குச் செல்லும்.">Your details go to the school office.</p>
+      <p data-ta="பேசுவது எளிதா? பள்ளி நேரத்தில் அழையுங்கள்.">Prefer to talk? Call during school hours.</p>
+      <p><a class="enq__tel" href="tel:{{school.tel}}">{{school.phone}}</a></p>
+      <p class="small muted"><x-fact k="admissions.replyTime"></p>
+    </div>
+    <form class="enq__form" id="enquiry-form" novalidate data-endpoint="{{school.enquiryEndpoint}}" data-whatsapp="{{school.whatsapp}}" data-email="{{school.email}}">
+      <div class="enq__summary" data-summary tabindex="-1" role="alert" hidden><h3></h3><ul></ul></div>
+      <div class="field" data-field="parent">
+        <label for="f-parent"><span data-ta="உங்கள் பெயர்">Your name</span> </label>
+        
+        <p class="field__err" id="e-parent" hidden></p>
+        <input id="f-parent" name="parent" type="text" autocomplete="name" maxlength="80" required aria-required="true">
+      </div>
+      <div class="field" data-field="student">
+        <label for="f-student"><span data-ta="மாணவரின் முதல் பெயர்">Student's first name</span> <span class="field__opt" data-ta="விருப்பம்">Optional</span></label>
+        <p class="field__hint" id="h-student" data-ta="உங்களுடன் பேசும்போது பயன்படுத்த மட்டும். முதல் பெயர் போதும்; விட்டுவிடவும் செய்யலாம்.">Only so the office can use it when they speak to you. A first name is enough, and you can leave it out.</p>
+        <p class="field__err" id="e-student" hidden></p>
+        <input id="f-student" name="student" type="text" autocomplete="off" maxlength="40" aria-describedby="h-student">
+      </div>
+      <div class="field" data-field="class">
+        <label for="f-class"><span data-ta="எந்த வகுப்புக்கு">Class you are asking about</span> </label>
+        
+        <p class="field__err" id="e-class" hidden></p>
+        <select id="f-class" name="class" required aria-required="true"><option value="" data-ta="வகுப்பைத் தேர்ந்தெடுக்கவும்">Choose a class</option><option value="LKG" data-ta="LKG">LKG</option><option value="UKG" data-ta="UKG">UKG</option><option value="Grade 1" data-ta="1ஆம் வகுப்பு">Grade 1</option><option value="Grade 2" data-ta="2ஆம் வகுப்பு">Grade 2</option><option value="Grade 3" data-ta="3ஆம் வகுப்பு">Grade 3</option><option value="Grade 4" data-ta="4ஆம் வகுப்பு">Grade 4</option><option value="Grade 5" data-ta="5ஆம் வகுப்பு">Grade 5</option><option value="Grade 6" data-ta="6ஆம் வகுப்பு">Grade 6</option><option value="Grade 7" data-ta="7ஆம் வகுப்பு">Grade 7</option><option value="Grade 8" data-ta="8ஆம் வகுப்பு">Grade 8</option><option value="Grade 9" data-ta="9ஆம் வகுப்பு">Grade 9</option><option value="Grade 10" data-ta="10ஆம் வகுப்பு">Grade 10</option><option value="Not sure yet" data-ta="இன்னும் தெரியவில்லை">Not sure yet</option></select>
+      </div>
+      <div class="field" data-field="phone">
+        <label for="f-phone"><span data-ta="கைபேசி எண்">Phone number</span> </label>
+        <p class="field__hint" id="h-phone" data-ta="10 இலக்க இந்தியக் கைபேசி எண்.">A 10-digit Indian mobile number.</p>
+        <p class="field__err" id="e-phone" hidden></p>
+        <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required aria-required="true" aria-describedby="h-phone">
+      </div>
+      <div class="field" data-field="email">
+        <label for="f-email"><span data-ta="மின்னஞ்சல்">Email address</span> <span class="field__opt" data-ta="விருப்பம்">Optional</span></label>
+        
+        <p class="field__err" id="e-email" hidden></p>
+        <input id="f-email" name="email" type="email" autocomplete="email" maxlength="120">
+      </div>
+      <div class="field" data-field="message">
+        <label for="f-message"><span data-ta="செய்தி">Message</span> <span class="field__opt" data-ta="விருப்பம்">Optional</span></label>
+        
+        <p class="field__err" id="e-message" hidden></p>
+        <textarea id="f-message" name="message" rows="4" maxlength="800"></textarea>
+      </div>
+      <p class="small" data-wa-only data-ta="இந்த இணையதளம் உங்கள் விவரங்களைச் சேமிப்பதில்லை. &lt;a href=&quot;privacy.html&quot;&gt;தனியுரிமை அறிவிப்பு&lt;/a&gt;">This website does not store your details. <a href="privacy.html">Privacy notice</a></p>
+      <p class="small" data-api-only hidden data-ta="உங்கள் விசாரணைக்குப் பதில் அளிக்க மட்டுமே விவரங்கள் பயன்படும். &lt;a href=&quot;privacy.html&quot;&gt;தனியுரிமை அறிவிப்பு&lt;/a&gt;">Your details are used only to answer this enquiry. <a href="privacy.html">Privacy notice</a></p>
+      <button class="btn" type="submit"><span data-wa-only data-ta="வாட்ஸ்அப்பில் அனுப்புக">Send on WhatsApp</span><span data-api-only hidden data-ta="விசாரணை அனுப்புக">Send enquiry</span> <x-icon n="arrow"></button>
+      <div class="enq__status" data-status role="status" tabindex="-1"></div>
+      <noscript><p>This form needs JavaScript. Please call <a href="tel:{{school.tel}}">{{school.phone}}</a> or <a href="https://wa.me/{{school.whatsapp}}">message the office on WhatsApp</a>.</p></noscript>
+    </form>
+  </div>
+</section>
+
+<section class="section" data-tone="white" aria-labelledby="cls-h">
+  <div class="wrap">
+    <div class="adm-head">
+      <h2 id="cls-h" data-ta="வகுப்புகளும் தகுதியும்">Classes and eligibility</h2>
+      <p class="lede" data-ta="ஒரு வகுப்பைத் தேர்ந்தெடுங்கள்; விசாரணைப் படிவம் அந்த வகுப்புடன் திறக்கும்.">Choose a class to start your enquiry with it filled in.</p>
+    </div>
+    <div class="classes"><div class="classes__stage"><h3 data-ta="மழலையர்">Kindergarten</h3><ul class="plain"><li><a class="mono" href="#enquiry" data-class="LKG" data-ta="LKG">LKG</a></li><li><a class="mono" href="#enquiry" data-class="UKG" data-ta="UKG">UKG</a></li></ul></div><div class="classes__stage"><h3 data-ta="தொடக்கநிலை">Primary</h3><ul class="plain"><li><a class="mono" href="#enquiry" data-class="Grade 1" data-ta="1ஆம் வகுப்பு">Grade 1</a></li><li><a class="mono" href="#enquiry" data-class="Grade 2" data-ta="2ஆம் வகுப்பு">Grade 2</a></li><li><a class="mono" href="#enquiry" data-class="Grade 3" data-ta="3ஆம் வகுப்பு">Grade 3</a></li><li><a class="mono" href="#enquiry" data-class="Grade 4" data-ta="4ஆம் வகுப்பு">Grade 4</a></li><li><a class="mono" href="#enquiry" data-class="Grade 5" data-ta="5ஆம் வகுப்பு">Grade 5</a></li></ul></div><div class="classes__stage"><h3 data-ta="நடுநிலை">Middle</h3><ul class="plain"><li><a class="mono" href="#enquiry" data-class="Grade 6" data-ta="6ஆம் வகுப்பு">Grade 6</a></li><li><a class="mono" href="#enquiry" data-class="Grade 7" data-ta="7ஆம் வகுப்பு">Grade 7</a></li><li><a class="mono" href="#enquiry" data-class="Grade 8" data-ta="8ஆம் வகுப்பு">Grade 8</a></li></ul></div><div class="classes__stage"><h3 data-ta="உயர்நிலை">Secondary</h3><ul class="plain"><li><a class="mono" href="#enquiry" data-class="Grade 9" data-ta="9ஆம் வகுப்பு">Grade 9</a></li><li><a class="mono" href="#enquiry" data-class="Grade 10" data-ta="10ஆம் வகுப்பு">Grade 10</a></li></ul></div></div>
+    <dl class="adm-list">
+      <div><dt data-ta="ஒவ்வொரு வகுப்புக்கும் வயது">Age for each class</dt><dd><x-fact k="admissions.age"></dd></div>
+      <div><dt data-ta="கட்டணம்">Fees</dt><dd><x-fact k="admissions.fees"></dd></div>
+      <div><dt data-ta="சேர்க்கை விதிமுறைகள்">Admission policy</dt><dd><x-fact k="admissions.policy"></dd></div>
+    </dl>
+  </div>
+</section>
+<x-fees>
+<section class="section" id="transport" data-tone="grey" aria-labelledby="bus-h">
+  <div class="wrap visit">
+    <x-clip id="bus-line">
+    <div class="stack"><h2 id="bus-h" data-ta="பள்ளிப் பேருந்து">Getting to school</h2><x-transport><p class="cluster"><a class="btn btn--ghost" href="https://wa.me/{{school.whatsapp}}?text=Hello%20Rightway%2C%20does%20a%20school%20bus%20come%20to%20my%20area%3F"><x-icon n="chat"> <span data-ta="உங்கள் பகுதி பற்றிக் கேளுங்கள்">Ask about your area</span></a></p></div>
+  </div>
+</section>
+<x-calendar>
+<section class="section" data-tone="blue" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h" data-ta="சேர்க்கை எப்படி நடக்கிறது">How admission works</h2>
+    <ol class="steps plain">
+      <li><h3 data-ta="விசாரணை">Enquiry</h3><p data-ta="படிவத்தை அனுப்புங்கள், அழையுங்கள் அல்லது செய்தி அனுப்புங்கள். எந்த வகுப்பு என்று சொல்லுங்கள்.">Send the form, call or message the office. Tell us which class you have in mind.</p></li>
+      <li><h3 data-ta="வருகை">Visit</h3><p data-ta="பள்ளிக்கு வந்து பாருங்கள்; அலுவலகத்தைச் சந்தியுங்கள்.">Come and see the school, and meet the office.</p></li>
+      <li><h3 data-ta="விண்ணப்பம்">Application</h3><p data-ta="விண்ணப்பத்தையும் கொண்டு வர வேண்டியவற்றையும் அலுவலகம் விளக்கும்.">The office explains the application and what to bring.</p></li>
+      <li><h3 data-ta="உறுதிப்படுத்தல்">Confirmation</h3><p data-ta="உங்கள் குழந்தையின் இடத்தையும் வகுப்பையும் பள்ளி உறுதிப்படுத்தும்.">The school confirms your child's place and class.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" data-tone="white" aria-labelledby="doc-h">
+  <div class="wrap adm-two">
+    <h2 id="doc-h" data-ta="தேவையான ஆவணங்கள்">Required documents</h2>
+    <div class="stack">
+      <p data-ta="பொதுவாகப் பள்ளிகள் கேட்பவை:">Schools usually ask for:</p>
+      <ul class="plain docs">
+        <li><x-stroke k="tick"><span data-ta="குழந்தையின் பிறப்புச் சான்றிதழ்">Your child's birth certificate</span></li>
+        <li><x-stroke k="tick"><span data-ta="பாஸ்போர்ட் அளவு புகைப்படங்கள்">Passport-size photographs</span></li>
+        <li><x-stroke k="tick"><span data-ta="வேறு பள்ளியிலிருந்து மாறினால், மாற்றுச் சான்றிதழ்">The transfer certificate, if your child is changing schools</span></li>
+      </ul>
+      <p data-ta="வருவதற்கு முன், ரைட்வேயின் சொந்தப் பட்டியலை அலுவலகத்திடம் கேளுங்கள்.">Ask the office for Rightway's own list before you come.</p>
+      <p><a href="https://wa.me/{{school.whatsapp}}?text=Hello%20Rightway%2C%20which%20documents%20do%20I%20need%20for%20admission%3F" data-ta="ஆவணங்கள் பற்றி வாட்ஸ்அப்பில் கேளுங்கள்">Ask about documents on WhatsApp</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit" data-tone="paper" aria-labelledby="visit-h">
+  <div class="wrap visit">
+    <x-photo id="v02-drone-gate-road" sizes="(min-width:900px) 55vw, 100vw">
+    <div class="stack">
+      <h2 id="visit-h" data-ta="பள்ளிக்கு வாருங்கள்">Visit the school</h2>
+      <p class="lede" data-ta="பள்ளியைச் சுற்றிப் பாருங்கள்; உங்கள் கேள்விகளை அலுவலகத்திடம் கேளுங்கள்.">See the school for yourself and put your questions to the office.</p>
+      <address>{{school.address}}</address>
+      <p><x-fact k="admissions.visitTimes"></p>
+      <p class="cluster"><a class="btn" href="{{school.maps}}" target="_blank" rel="noopener"><x-icon n="pin"> <span data-ta="வழி காட்டு">Get directions</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" data-tone="white" aria-labelledby="con-h">
+  <div class="wrap">
+    <h2 id="con-h" data-ta="தொடர்புக்கு">Contact the school</h2>
+    <dl class="adm-list adm-list--contact">
+      <div><dt data-ta="தொலைபேசி">Phone</dt><dd><a href="tel:{{school.tel}}">{{school.phone}}</a></dd></div>
+      <div><dt data-ta="வாட்ஸ்அப்">WhatsApp</dt><dd><a href="https://wa.me/{{school.whatsapp}}">{{school.phone}}</a></dd></div>
+      <div><dt data-ta="மின்னஞ்சல்">Email</dt><dd><a class="break" href="mailto:{{school.email}}">{{school.email}}</a></dd></div>
+      <div><dt data-ta="அலுவலக நேரம்">Office hours</dt><dd><x-fact k="admissions.officeHours"></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="vista" data-tone="night" aria-label="The school in pictures"><x-photo id="v06-campus-building-and-ground" sizes="100vw"></section>
+
+<section class="endband" data-tone="ink">
+  <div class="wrap">
+    <h2 data-ta="ஒரு விசாரணையுடன் தொடங்குங்கள்.">Start with one enquiry.</h2>
+    <p class="cluster"><a class="btn" href="#enquiry"><span data-ta="விசாரணை அனுப்புக">Send an enquiry</span></a> <a class="btn btn--ghost" href="tel:{{school.tel}}"><x-icon n="phone"> <span data-ta="பள்ளியை அழைக்க">Call the school</span></a></p>
+  </div>
+</section>

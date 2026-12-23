@@ -1,0 +1,520 @@
+{
+ "building": {
+  "cut": [
+   "V02",
+   3.05,
+   5.03,
+   0.45,
+   "1290:726:630:60"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 60,
+  "cap": "Our school in Avaniyapuram · 2022–23",
+  "capTa": "அவனியாபுரத்தில் எங்கள் பள்ளி · 2022–23",
+  "alt": "The school from the air: a white and green two-storey building, a red-earth ground, trees and yellow school buses",
+  "tone": "#003c35",
+  "hue": 185
+ },
+ "karate-court": {
+  "cut": [
+   "V02",
+   536.1,
+   541.7,
+   0.7,
+   "1920:1080:0:0"
+  ],
+  "grade": "colorbalance=gm=.04:gh=.05:bm=-.03:bh=-.04,eq=contrast=1.12:saturation=1.12",
+  "focus": 45,
+  "cap": "Karate in the courtyard · 2022–23",
+  "capTa": "முற்றத்தில் கராத்தே · 2022–23",
+  "alt": "Boys in white karate suits practise strikes together in the school courtyard",
+  "tone": "#003b40"
+ },
+ "silambam-boy": {
+  "cut": [
+   "V02",
+   568.7,
+   573.8,
+   0.6,
+   "1226:690:150:245"
+  ],
+  "grade": "colorbalance=gm=.04:gh=.05:bm=-.03:bh=-.04,eq=contrast=1.12:saturation=1.12",
+  "focus": 45,
+  "cap": "Silambam practice · 2022–23",
+  "capTa": "சிலம்பப் பயிற்சி · 2022–23",
+  "alt": "A boy crouches and spins a silambam stick round him in the courtyard",
+  "tone": "#262c56"
+ },
+ "silambam-girl": {
+  "cut": [
+   "V02",
+   607,
+   613.6,
+   0.7,
+   "1226:690:420:245"
+  ],
+  "grade": "colorbalance=gm=.04:gh=.05:bm=-.03:bh=-.04,eq=contrast=1.12:saturation=1.12",
+  "focus": 55,
+  "cap": "Silambam practice · 2022–23",
+  "capTa": "சிலம்பப் பயிற்சி · 2022–23",
+  "alt": "A girl in school uniform sweeps a silambam stick low across the courtyard",
+  "tone": "#47203e"
+ },
+ "volleyball-boys": {
+  "cut": [
+   "V02",
+   726.2,
+   731.3,
+   0.8,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 35,
+  "cap": "Volleyball from above · 2022–23",
+  "capTa": "வாலிபால், மேலிருந்து · 2022–23",
+  "alt": "Seen from straight above, boys play volleyball on the red earth of the front ground",
+  "tone": "#4f2011"
+ },
+ "volleyball-girls": {
+  "cut": [
+   "V02",
+   731.7,
+   735.4,
+   0.6,
+   "1653:930:0:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 55,
+  "cap": "Volleyball on the front ground · 2022–23",
+  "capTa": "முன் மைதானத்தில் வாலிபால் · 2022–23",
+  "alt": "Seen from the air, girls in plum uniform play volleyball on the front ground",
+  "tone": "#4f2011",
+  "crf": 31
+ },
+ "badminton": {
+  "cut": [
+   "V02",
+   717.6,
+   723.3,
+   0.8,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 38,
+  "cap": "Badminton in the courtyard · 2022–23",
+  "capTa": "முற்றத்தில் பேட்மிண்டன் · 2022–23",
+  "alt": "Players leap for the shuttle on the green courtyard court",
+  "tone": "#003c37"
+ },
+ "badminton-air": {
+  "cut": [
+   "V02",
+   723.7,
+   725.9,
+   0.5,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 50,
+  "cap": "The badminton court from above · 2022–23",
+  "capTa": "பேட்மிண்டன் களம், மேலிருந்து · 2022–23",
+  "alt": "The green badminton court seen from the air, half in the building's shadow",
+  "tone": "#003c30"
+ },
+ "swings": {
+  "cut": [
+   "V02",
+   735.65,
+   737.2,
+   0.4,
+   "1653:930:267:0"
+  ],
+  "grade": "colorbalance=gm=.04:gh=.05:bm=-.03:bh=-.04,eq=contrast=1.12:saturation=1.12",
+  "focus": 45,
+  "cap": "On the swings · 2022–23",
+  "capTa": "ஊஞ்சலில் · 2022–23",
+  "alt": "Two boys swing side by side under the trees",
+  "tone": "#4f2011"
+ },
+ "play-frame": {
+  "cut": [
+   "V02",
+   737.45,
+   739.75,
+   0.45,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 30,
+  "cap": "At the play area · 2022–23",
+  "capTa": "விளையாட்டு இடத்தில் · 2022–23",
+  "alt": "Boys sit and climb together on a bright play frame",
+  "tone": "#4f2011"
+ },
+ "microscope": {
+  "cut": [
+   "V02",
+   486.3,
+   491.4,
+   0.8,
+   "1600:900:200:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 62,
+  "cap": "Looking through a microscope · 2022–23",
+  "capTa": "நுண்ணோக்கி வழியே · 2022–23",
+  "alt": "A girl bends over a microscope and turns its focus knob",
+  "tone": "#4b1e35"
+ },
+ "flasks": {
+  "cut": [
+   "V02",
+   493.8,
+   499.1,
+   0.8,
+   "1653:930:133:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 45,
+  "cap": "A science lesson with flasks · 2022–23",
+  "capTa": "குடுவைகளுடன் அறிவியல் பாடம் · 2022–23",
+  "alt": "Three girls hold up glass flasks and watch the liquid",
+  "tone": "#501e20"
+ },
+ "computers": {
+  "cut": [
+   "V02",
+   508.5,
+   510.5,
+   0.45,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 50,
+  "cap": "At the computers · 2022–23",
+  "capTa": "கணினிகளில் · 2022–23",
+  "alt": "Boys in white caps work at a row of computers, seen from behind",
+  "tone": "#4f2011"
+ },
+ "library-boy": {
+  "cut": [
+   "V02",
+   296.2,
+   298.1,
+   0.4,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 22,
+  "cap": "Choosing a book · 2022–23",
+  "capTa": "ஒரு புத்தகத்தைத் தேர்ந்தெடுத்தல் · 2022–23",
+  "alt": "A boy stands at the library shelves and turns the pages of a book",
+  "tone": "#4f2011"
+ },
+ "library-table": {
+  "cut": [
+   "V02",
+   298.3,
+   300.4,
+   0.4,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 50,
+  "cap": "Reading in the library · 2022–23",
+  "capTa": "நூலகத்தில் வாசிப்பு · 2022–23",
+  "alt": "Boys read round a long library table",
+  "tone": "#4f2011"
+ },
+ "bus-line": {
+  "cut": [
+   "V02",
+   33.75,
+   37.1,
+   0.7,
+   "1200:675:720:250"
+  ],
+  "grade": "colorbalance=gm=.04:gh=.05:bm=-.03:bh=-.04,eq=contrast=1.12:saturation=1.12",
+  "focus": 45,
+  "cap": "Coming in from the school bus · 2022–23",
+  "capTa": "பள்ளிப் பேருந்திலிருந்து உள்ளே · 2022–23",
+  "alt": "Children with school bags walk in a line past the yellow school bus",
+  "tone": "#173913"
+ },
+ "steps": {
+  "cut": [
+   "V02",
+   44.2,
+   45.7,
+   0.4,
+   "1653:930:200:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 62,
+  "cap": "Up the front steps · 2022–23",
+  "capTa": "முன்படிகளில் ஏறி · 2022–23",
+  "alt": "From above, children with bags climb the front steps into school",
+  "tone": "#003c36"
+ },
+ "assembly": {
+  "cut": [
+   "V02",
+   81.6,
+   89.2,
+   1,
+   "1500:844:420:236"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 35,
+  "cap": "Morning assembly, from above · 2022–23",
+  "capTa": "காலை வழிபாடு, மேலிருந்து · 2022–23",
+  "alt": "Seen from straight above, lines of children take their places for assembly",
+  "tone": "#4f2011",
+  "crf": 31
+ },
+ "pencil": {
+  "cut": [
+   "V02",
+   208.4,
+   210.25,
+   0.4,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 45,
+  "cap": "Writing with a pencil · 2022–23",
+  "capTa": "பென்சிலால் எழுதுதல் · 2022–23",
+  "alt": "A child's hand writes across a page with a pencil",
+  "tone": "#362650",
+  "hue": 300
+ },
+ "quran-hands": {
+  "cut": [
+   "V02",
+   401.4,
+   403.1,
+   0.4,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 50,
+  "cap": "Following the lines of the Qur'an · 2022–23",
+  "capTa": "குர்ஆன் வரிகளைப் பின்தொடர்ந்து · 2022–23",
+  "alt": "A girl's finger follows the lines of an open Qur'an",
+  "tone": "#4e1d2b",
+  "hue": 5
+ },
+ "word-tiles": {
+  "cut": [
+   "V02",
+   119.2,
+   122.8,
+   0.7,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 50,
+  "cap": "Building words with letter tiles · 2022–23",
+  "capTa": "எழுத்துச் சில்லுகளால் சொற்கள் · 2022–23",
+  "alt": "A small child's hands build words with letter tiles",
+  "tone": "#003c2e"
+ },
+ "floor-exercise": {
+  "cut": [
+   "V02",
+   688,
+   695.6,
+   1,
+   "1120:630:560:380"
+  ],
+  "grade": "colorbalance=gm=.04:gh=.05:bm=-.03:bh=-.04,eq=contrast=1.12:saturation=1.12",
+  "focus": 50,
+  "cap": "Floor exercises · 2022–23",
+  "capTa": "தரைப் பயிற்சிகள் · 2022–23",
+  "alt": "Young children in white do floor exercises together in a hall",
+  "tone": "#4f2011"
+ },
+ "mother-girl": {
+  "cut": [
+   "V02",
+   8.2,
+   10.8,
+   0.5,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 40,
+  "cap": "Arriving at school · 2022–23",
+  "capTa": "பள்ளிக்கு வருகை · 2022–23",
+  "alt": "A mother and her daughter walk in across the school ground in the morning",
+  "tone": "#173913"
+ },
+ "teacher-board": {
+  "cut": [
+   "V02",
+   196.5,
+   200.2,
+   0.7,
+   "1653:930:267:0"
+  ],
+  "grade": "eq=contrast=1.08:saturation=1.12",
+  "focus": 50,
+  "cap": "A lesson at the board · 2022–23",
+  "capTa": "கரும்பலகையில் ஒரு பாடம் · 2022–23",
+  "alt": "A teacher writes on the board, seen from behind",
+  "tone": "#1d2e56"
+ },
+ "explain-girl": {
+  "cut": [
+   "V10",
+   1456.5,
+   1464,
+   1,
+   "1524:857:396:0"
+  ],
+  "grade": "hqdn3d=3:2:6:6,eq=contrast=1.08:saturation=1.12",
+  "focus": 82,
+  "cap": "Explaining her poster · World Arabic Day, 3 December 2018",
+  "capTa": "தன் சுவரொட்டியை விளக்குகிறார் · உலக அரபு தினம், 3 டிசம்பர் 2018",
+  "alt": "A girl holds a microphone and points out the parts of a poster",
+  "tone": "#252c56"
+ },
+ "explain-boy": {
+  "cut": [
+   "V10",
+   1722,
+   1729,
+   1,
+   "1524:857:60:0"
+  ],
+  "grade": "hqdn3d=3:2:6:6,eq=contrast=1.08:saturation=1.12",
+  "focus": 30,
+  "cap": "Explaining a poster · World Arabic Day, 3 December 2018",
+  "capTa": "ஒரு சுவரொட்டியை விளக்குதல் · உலக அரபு தினம், 3 டிசம்பர் 2018",
+  "alt": "A boy holds a microphone and points to a painted hand on a poster",
+  "tone": "#4f2011",
+  "crf": 31
+ },
+ "two-mics": {
+  "cut": [
+   "V10",
+   1826,
+   1833,
+   1,
+   "1400:787:300:60"
+  ],
+  "grade": "hqdn3d=3:2:6:6,eq=contrast=1.08:saturation=1.12",
+  "focus": 40,
+  "cap": "Two children speak together · World Arabic Day, 3 December 2018",
+  "capTa": "இரு குழந்தைகள் சேர்ந்து பேசுகின்றனர் · உலக அரபு தினம், 3 டிசம்பர் 2018",
+  "alt": "A small boy and a small girl speak into microphones outdoors",
+  "tone": "#322852",
+  "crf": 31
+ },
+ "march": {
+  "cut": [
+   "V06",
+   609.5,
+   616.5,
+   1,
+   "1920:1080:0:0"
+  ],
+  "grade": "hqdn3d=3:2:6:6,eq=contrast=1.08:saturation=1.12",
+  "focus": 60,
+  "cap": "The march past · Sports Meet, 12 January 2019",
+  "capTa": "அணிவகுப்பு · விளையாட்டு விழா, 12 ஜனவரி 2019",
+  "alt": "A long line of boys in white marches along the track",
+  "tone": "#4f2011",
+  "crf": 31
+ },
+ "ribbon-drill": {
+  "cut": [
+   "V06",
+   1031,
+   1038,
+   1,
+   "1480:832:440:150"
+  ],
+  "grade": "hqdn3d=3:2:6:6,eq=contrast=1.08:saturation=1.12",
+  "focus": 45,
+  "cap": "The ribbon drill · Sports Meet, 12 January 2019",
+  "capTa": "ரிப்பன் பயிற்சி · விளையாட்டு விழா, 12 ஜனவரி 2019",
+  "alt": "Boys in white move together in a ribbon drill on the ground",
+  "tone": "#4f2011",
+  "crf": 31
+ },
+ "rolls": {
+  "cut": [
+   "V06",
+   3000,
+   3005.4,
+   0.9,
+   "1920:1080:0:0"
+  ],
+  "grade": "hqdn3d=3:2:6:6,eq=contrast=1.08:saturation=1.12",
+  "focus": 40,
+  "cap": "Karate rolls on the ground · Sports Meet, 12 January 2019",
+  "capTa": "மைதானத்தில் கராத்தே உருளல் · விளையாட்டு விழா, 12 ஜனவரி 2019",
+  "alt": "Boys in karate suits roll, land and stand up again",
+  "tone": "#4f2011"
+ },
+ "race": {
+  "cut": [
+   "V06",
+   3367.7,
+   3370.2,
+   0.55,
+   "1920:1080:0:0"
+  ],
+  "grade": "hqdn3d=3:2:6:6,eq=contrast=1.08:saturation=1.12",
+  "focus": 40,
+  "cap": "The obstacle race · Sports Meet, 12 January 2019",
+  "capTa": "தடை ஓட்டம் · விளையாட்டு விழா, 12 ஜனவரி 2019",
+  "alt": "A boy in white leaps over low tables in a race",
+  "tone": "#4f2011"
+ },
+ "gate-boy": {
+  "cut": [
+   "V06",
+   68.9,
+   73.8,
+   0.9,
+   "1920:1080:0:0"
+  ],
+  "grade": "hqdn3d=3:2:6:6,eq=contrast=1.08:saturation=1.12",
+  "focus": 50,
+  "cap": "In through the school gate · Sports Meet, 12 January 2019",
+  "capTa": "பள்ளி வாசல் வழியே · விளையாட்டு விழா, 12 ஜனவரி 2019",
+  "alt": "Seen from behind, a boy walks in through the open school gate",
+  "tone": "#003551"
+ },
+ "karate-stage": {
+  "cut": [
+   "V05",
+   86,
+   93,
+   1,
+   "1400:787:260:290"
+  ],
+  "focus": 50,
+  "cap": "Karate at the Annual Day · Annual Day, 31 January 2026",
+  "capTa": "ஆண்டு விழாவில் கராத்தே · ஆண்டு விழா, 31 ஜனவரி 2026",
+  "alt": "A large group of boys in white karate suits move together on a blue-lit stage",
+  "tone": "#272b56",
+  "crf": 31
+ },
+ "sing": {
+  "cut": [
+   "V09",
+   254.4,
+   257.4,
+   0.8,
+   "1920:1080:0:0"
+  ],
+  "focus": 20,
+  "cap": "An Arabic song · Annual Day, 31 January 2026",
+  "capTa": "அரபுப் பாடல் · ஆண்டு விழா, 31 ஜனவரி 2026",
+  "alt": "Boys in waistcoats sing together with hand actions",
+  "tone": "#1e2e56"
+ }
+}

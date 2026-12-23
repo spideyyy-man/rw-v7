@@ -1,0 +1,131 @@
+{
+  "_readme": "The school's facts, in one place. Edit a value, then run: node lab/build.mjs. {\"value\": \"English\", \"ta\": \"Tamil\"} gives both languages. null shows a marked 'To be confirmed' label; add \"provisional\": true to mark a value as provisional.",
+  "name": "Rightway Matriculation School",
+  "founded": "2011",
+  "trust": "Alhidhaya Educational Trust",
+  "phone": "+91 77080 50500",
+  "tel": "+917708050500",
+  "whatsapp": "917708050500",
+  "email": "rightwayislamicschool@gmail.com",
+  "address": "Flat No. 93, 94, 95, Rightway 2nd Street, Nethaji Nagar, Avaniyapuram, Madurai 625012, Tamil Nadu",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Rightway%202nd%20Street%2C%20Nethaji%20Nagar%2C%20Avaniyapuram%2C%20Madurai%20625012",
+  "hours": "8:50 AM – 4:10 PM",
+  "classes": "LKG to Grade 10",
+  "curriculum": "Tamil Nadu Matriculation",
+  "instagram": "https://www.instagram.com/rightway_islamic_school",
+  "youtube": "https://www.youtube.com/@rightwayislamicschool-madurai",
+  "channel": "https://whatsapp.com/channel/0029VbBDHnt1NCrNDB7fKv2E",
+  "enquiryEndpoint": null,
+  "_later": "Empty until the school supplies them; nothing shows on the site while a list is empty. notices: {value, ta, until}. calendar: {date, to?, value, ta}. transport.routes: {value, ta, leaves, term}. quotes: {value, ta, who, consent: true}. Dates are YYYY-MM-DD.",
+  "notices": [],
+  "calendar": [],
+  "transport": {
+    "ask": {
+      "value": "The school's 2022–23 film shows children arriving on yellow Rightway school buses. Ask the office which areas are covered this year, the timings and the bus fee.",
+      "ta": "பள்ளியின் 2022–23 காணொளியில் குழந்தைகள் மஞ்சள் நிற ரைட்வே பள்ளிப் பேருந்துகளில் வருகிறார்கள். இந்த ஆண்டு எந்தப் பகுதிகளுக்குப் பேருந்து உண்டு, நேரம், கட்டணம் ஆகியவற்றை அலுவலகத்திடம் கேளுங்கள்."
+    },
+    "routes": []
+  },
+  "quotes": [],
+  "correspondent": {
+    "name": "Haroun Rasheed",
+    "bio": {
+      "value": "Represents Alhidhaya Educational Trust, which manages the school.",
+      "ta": "பள்ளியை நிர்வகிக்கும் அல்ஹிதாயா கல்வி அறக்கட்டளையின் பிரதிநிதி."
+    }
+  },
+  "principal": {
+    "name": "Hameetha",
+    "bio": {
+      "value": "Leads the teachers and the school day. To speak with the Principal, call the school office.",
+      "ta": "ஆசிரியர்களையும் பள்ளி நாளையும் வழிநடத்துகிறார். முதல்வரிடம் பேச, பள்ளி அலுவலகத்தை அழையுங்கள்."
+    }
+  },
+  "admissions": {
+    "dates": {
+      "value": "Ask the office for this year's dates",
+      "ta": "இந்த ஆண்டின் தேதிகளை அலுவலகத்திடம் கேளுங்கள்"
+    },
+    "fees": {
+      "value": "The office will give you the current fees for your child's class. Call or send a WhatsApp message.",
+      "ta": "உங்கள் குழந்தையின் வகுப்புக்கான தற்போதைய கட்டணத்தை அலுவலகம் தெரிவிக்கும். அழையுங்கள் அல்லது வாட்ஸ்அப்பில் கேளுங்கள்."
+    },
+    "age": {
+      "value": "Tell the office your child's date of birth, and they will confirm the right class.",
+      "ta": "உங்கள் குழந்தையின் பிறந்த தேதியைச் சொல்லுங்கள்; ஏற்ற வகுப்பை அலுவலகம் உறுதிப்படுத்தும்."
+    },
+    "policy": {
+      "value": "Admission follows four steps: enquiry, visit, application and confirmation. The office will explain the rules for your child's class.",
+      "ta": "சேர்க்கை நான்கு படிகளில் நடக்கிறது: விசாரணை, வருகை, விண்ணப்பம், உறுதிப்படுத்தல். உங்கள் குழந்தையின் வகுப்புக்கான விதிமுறைகளை அலுவலகம் விளக்கும்."
+    },
+    "officeHours": {
+      "value": "Call during school hours, 8:50 AM – 4:10 PM.",
+      "ta": "பள்ளி நேரத்தில் அழையுங்கள்: 8:50 AM – 4:10 PM."
+    },
+    "visitTimes": {
+      "value": "Please call before you come, so the office can suggest a good time.",
+      "ta": "வருவதற்கு முன் அழையுங்கள்; ஏற்ற நேரத்தை அலுவலகம் சொல்லும்."
+    },
+    "replyTime": {
+      "value": "If your question is urgent, calling is the quickest way.",
+      "ta": "அவசரமான கேள்வி என்றால், அழைப்பதே விரைவான வழி."
+    },
+    "feeTable": null
+  },
+  "academics": {
+    "subjects": {
+      "value": "The state syllabus up to Grade 10 covers Tamil, English, Mathematics, Science and Social Science. Ask the office for the subjects in your child's class.",
+      "ta": "10ஆம் வகுப்பு வரையிலான மாநிலப் பாடத்திட்டத்தில் தமிழ், ஆங்கிலம், கணிதம், அறிவியல், சமூக அறிவியல் உள்ளன. உங்கள் குழந்தையின் வகுப்புக்கான பாடங்களை அலுவலகத்திடம் கேளுங்கள்."
+    },
+    "medium": {
+      "value": "The office will tell you the medium, the languages taught and the class size for your child's class.",
+      "ta": "உங்கள் குழந்தையின் வகுப்புக்கான பயிற்று மொழி, கற்பிக்கப்படும் மொழிகள், வகுப்பு அளவு ஆகியவற்றை அலுவலகம் தெரிவிக்கும்."
+    },
+    "assessment": {
+      "value": "Grade 10 leads to the Tamil Nadu state public examination.",
+      "ta": "10ஆம் வகுப்பின் முடிவில் தமிழ்நாடு அரசுப் பொதுத் தேர்வு."
+    },
+    "laboratories": {
+      "value": "The school's 2022–23 film shows students at work with flasks and models. When you visit, ask to see where science is taught today.",
+      "ta": "பள்ளியின் 2022–23 காணொளியில் மாணவர்கள் குடுவைகளுடனும் மாதிரிகளுடனும் செயல்படுகிறார்கள். நீங்கள் வரும்போது, இன்று அறிவியல் கற்பிக்கப்படும் இடத்தைக் காட்டும்படி கேளுங்கள்."
+    }
+  },
+  "islamic": {
+    "programme": {
+      "value": "The office can tell you what your child's class is taught, from Qur'an reading to hadith.",
+      "ta": "குர்ஆன் வாசிப்பு முதல் ஹதீஸ் வரை, உங்கள் குழந்தையின் வகுப்பில் கற்பிக்கப்படுவதை அலுவலகம் தெரிவிக்கும்."
+    },
+    "arabicClasses": {
+      "value": "Ask the office which classes learn Arabic this year.",
+      "ta": "இந்த ஆண்டு எந்த வகுப்புகளுக்கு அரபு கற்பிக்கப்படுகிறது என்று அலுவலகத்திடம் கேளுங்கள்."
+    },
+    "hifz": {
+      "value": "If your child would like to memorise the Qur'an, speak to the office about classes, timings and teachers.",
+      "ta": "உங்கள் குழந்தை குர்ஆனை மனனம் செய்ய விரும்பினால், வகுப்புகள், நேரம், ஆசிரியர்கள் பற்றி அலுவலகத்திடம் பேசுங்கள்."
+    }
+  },
+  "extracurricular": {
+    "schedule": {
+      "value": "Ask the office which activities are open to your child's class this year, on which days, and who coaches them.",
+      "ta": "இந்த ஆண்டு உங்கள் குழந்தையின் வகுப்புக்கு எந்தச் செயல்பாடுகள், எந்த நாட்களில், யார் பயிற்சி தருகிறார்கள் என்று அலுவலகத்திடம் கேளுங்கள்."
+    }
+  },
+  "privacy": {
+    "retention": {
+      "value": "You can ask us to delete your enquiry details at any time.",
+      "ta": "உங்கள் விசாரணை விவரங்களை நீக்கும்படி எப்போது வேண்டுமானாலும் கேட்கலாம்."
+    },
+    "updated": {
+      "value": "This version: 22 December 2026.",
+      "ta": "இந்தப் பதிப்பு: 22 டிசம்பர் 2026."
+    }
+  },
+  "vision": {
+    "value": "To provide meaningful education that develops knowledgeable, responsible and well-rounded individuals grounded in strong values.",
+    "ta": "உறுதியான நற்பண்புகளில் வேரூன்றிய, அறிவும் பொறுப்பும் கொண்ட முழுமையான மனிதர்களை உருவாக்கும் பொருள்மிக்க கல்வியை வழங்குவது."
+  },
+  "mission": {
+    "value": "To combine academic excellence, Islamic education, moral values and co-curricular experiences so that every student grows intellectually, spiritually, physically and socially.",
+    "ta": "சிறந்த கல்வி, இஸ்லாமியக் கல்வி, நற்பண்புகள், கூடுதல் செயல்பாடுகள் ஆகியவற்றை இணைத்து, ஒவ்வொரு மாணவரும் அறிவிலும் ஆன்மிகத்திலும் உடலிலும் சமூகத்திலும் வளரச் செய்வது."
+  }
+}

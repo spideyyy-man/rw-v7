@@ -1,0 +1,36 @@
+.tour__head{display:grid;gap:var(--s-4);padding-block:var(--s-6)}.tour h1{font-size:var(--t-2)}@media (min-width:900px){.tour__head{grid-template-columns:auto 1fr;align-items:baseline;gap:var(--s-7);padding-block:var(--s-5)}}
+.map{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}.map__in{position:relative;width:100%}.map img{width:100%;height:auto}
+.map__pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:.6rem;min-height:3rem;padding:.35rem 1rem .35rem .5rem;border:2px solid #FFF3DC;border-radius:2rem;background:#0D1A17;color:#FFF3DC;font:600 1rem/1.2 var(--f-display);cursor:pointer;white-space:nowrap;transition:background-color var(--d-1),color var(--d-1)}
+.map__pin i{width:1.1rem;height:1.1rem;border-radius:50%;background:#FFC53D;box-shadow:0 0 0 0 #FFC53D}.map__pin:is(:hover,:focus-visible){background:#FFC53D;color:#0D1A17}.map__pin:is(:hover,:focus-visible) i{background:#0D1A17}.map__pin:focus-visible{outline-color:#FFF3DC;box-shadow:0 0 0 3px #0D1A17}
+.map__pin[data-place=play]{transform:translate(-86%,-50%)}
+@media (max-aspect-ratio:1/1){.map__in{width:115svh;max-width:none}.map img{max-width:none}}
+.tour__inside{padding-block:var(--s-7) var(--section);display:grid;gap:var(--s-5)}
+.place{width:min(64rem,100vw - 2rem);max-width:none;max-height:calc(100dvh - 2rem);padding:0;border:0;overflow:auto;background:var(--bg);color:var(--text)}.place::backdrop{background:rgb(8 16 14/.82)}
+.place .clip__move{aspect-ratio:16/9}.place figcaption{padding:.6rem var(--s-5) 0}.place__text{padding:var(--s-5);display:grid;gap:var(--s-4);justify-items:start}
+@media (max-width:599px){.place .clip__move{aspect-ratio:4/5;max-height:56dvh;width:100%}}
+@media (prefers-reduced-motion:no-preference){.place[open]{animation:place .45s var(--e-out)}@keyframes place{from{opacity:0;transform:scale(.94)}}}
+#campus-tour-mount:empty{display:none}
+#campus-tour-mount{height:calc(100svh - var(--head-h))}
+.now{display:grid;gap:var(--s-6);margin-top:var(--s-6)}
+.now__photo img{aspect-ratio:16/9}
+.now__list li{padding-block:var(--s-5);border-top:1px solid var(--line)}
+.now__list a{display:inline-block;padding-block:.5rem}
+.now__list p{color:var(--text-2);max-width:40ch}
+@media (min-width:900px){
+  .tour__grid{grid-template-columns:1fr 1.1fr;min-height:calc(100svh - var(--head-h))}
+  .now{grid-template-columns:1.4fr 1fr;gap:var(--s-8)}
+}
+/* Walk in on film: four real clips, each wiped over the last. Without motion: four pictures with their words. */
+.walk__head{padding-block:var(--s-8) var(--s-6);display:grid;gap:var(--s-4)}
+.walk__view{display:grid;gap:var(--s-7);padding-bottom:var(--s-8)}
+.walk__film{display:none}
+.walk__stop .photo img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.walk__card{--text:var(--ink);--text-2:#45455F;color:var(--text);background:var(--paper);padding:var(--s-5) var(--s-6) var(--s-5) var(--gutter);max-width:min(30rem,78vw)}
+.walk__card p{margin-top:var(--s-2)}.walk__card h3{font-size:var(--t-2)}
+.walk.is-live .walk__run{height:560vh}
+.is-live .walk__view{position:sticky;top:0;height:100vh;height:100svh;padding:0;overflow:clip}
+.is-live .walk__stop{position:absolute;inset:0}
+.is-live .walk__stop :is(.photo,.photo img,.walk__film){position:absolute;inset:0;width:100%;height:100%;max-height:none;margin:0}
+.is-live .walk__film{display:block}
+.is-live .walk__card{position:absolute;left:0;bottom:0}
+@media (max-width:899px){.is-live .walk__card{bottom:5.5rem}}

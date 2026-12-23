@@ -1,0 +1,18 @@
+.ex-cards{margin-top:var(--s-6)}@media (min-width:1000px){.ex-cards{grid-template-columns:repeat(3,1fr)}}
+.ex-part{display:grid;gap:var(--s-7) var(--s-6)}.ex-part :is(.clip__move,.photo>img){aspect-ratio:16/9;width:100%;object-fit:cover}
+@media (min-width:900px){.ex-part{grid-template-columns:1fr 1fr;align-items:end}.ex-part>:nth-child(2n){margin-top:var(--s-7)}}
+/* silambam: the film is turned by the scroll */
+.slow__pin{position:relative;height:100vh;height:100svh;overflow:clip}.slow__still{position:absolute;inset:0}.slow__film{display:none;position:absolute;inset:0;width:100%;height:100%}@media (max-aspect-ratio:4/5){.is-live .slow__film,.slow__still .clip__move{height:72%!important}}
+.slow__still figcaption{position:absolute;left:34rem;bottom:0;padding:.6rem var(--gutter) .6rem 1.1rem;background:#0D1A17;color:#FFF3DC;z-index:2}.slow__still .clip__btn{top:calc(var(--head-h) + 1rem)}
+.slow__text{position:absolute;z-index:2;left:0;bottom:0;max-width:34rem;padding:var(--s-6) var(--s-6) var(--s-7) var(--gutter);background:var(--bg)}.slow__text p{margin-top:var(--s-3);font-size:var(--t-lede)}
+.slow__bar{display:none}.slow:not(.is-live) .slow__how{display:none}
+.slow.is-live{height:380vh}.is-live .slow__pin{position:sticky;top:0}.is-live .slow__film{display:block;opacity:0}.is-ready .slow__film{opacity:1}.is-live .clip__btn,.is-ready .slow__still video{display:none}
+.is-live .slow__bar{display:block;position:absolute;z-index:3;left:0;right:0;bottom:0;height:5px}.slow__bar i{display:block;height:100%;background:var(--accent);transform:scaleX(0);transform-origin:left}
+@media (max-width:899px){.slow__text{right:0;max-width:none;padding-bottom:6.5rem}.slow__still figcaption{left:0;padding-left:var(--gutter);z-index:3;max-width:calc(100% - 7.5rem)}html[lang=ta] .slow__still figcaption{max-width:calc(100% - 10.5rem)}}
+.list__ask{margin-top:var(--s-7)}
+.list__ask{border-top:1px solid var(--line);padding-top:1.5rem;max-width:60ch}
+.list__national{margin-top:var(--s-8)}
+.list__national ul{margin-top:var(--s-5)}
+.list__national li{padding-block:var(--s-3);position:relative;color:var(--blue);font:600 var(--t-1)/1.05 var(--f-display);letter-spacing:-.035em}
+html[lang=ta] .list__national li{line-height:1.35;letter-spacing:0;font-size:var(--t-2)}
+.list__national li::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--blue);transform:scaleX(var(--on,1));transform-origin:left}

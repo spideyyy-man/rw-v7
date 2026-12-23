@@ -1,0 +1,119 @@
+/* These have no tone of their own, and the page body is blue */
+.album__count,.album__empty,.filters{--text:var(--ink);--text-2:#45455F;--line:#CFCFD9;--input:#75758C;--link:var(--blue);--accent:var(--blue);--focus:var(--blue);color:var(--text)}
+.year[data-tone=grey]{--line:#B9B9C6}
+/* Opening: an album lying open. Script closes it, then turns the cover. */
+.opening{overflow:clip}
+.opening__view{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:clamp(1.5rem,4vw,5rem);min-height:calc(100svh - var(--head-h));padding-block:2rem 3rem}
+.opening .lede{margin-top:1.5rem;max-width:24ch}
+.book{position:relative;display:grid;grid-template-columns:1fr 1fr;perspective:2200px;filter:drop-shadow(0 30px 40px rgb(4 4 28/.35))}
+.book__page{background:#fff;color:var(--ink);--text-2:#45455F;padding:clamp(.6rem,1.4vw,1.5rem);aspect-ratio:4/5;display:flex;min-width:0}
+.book__page .photo{display:flex;flex-direction:column;flex:1;min-width:0}
+.book__page img{flex:1;min-height:0;height:0}
+.book__page figcaption{min-height:3.5em}
+.book__page--r{grid-column:2}
+.book__page--l{grid-row:1;box-shadow:inset -18px 0 24px -18px rgb(4 4 28/.35)}
+.book__page--r{box-shadow:inset 18px 0 24px -18px rgb(4 4 28/.35)}
+.book__leaf{display:none}
+.is-bound .book__leaf{display:block;position:absolute;left:50%;top:0;width:50%;height:100%;transform-origin:0 50%;transform-style:preserve-3d}
+.book__cover,.book__inside{position:absolute;inset:0;backface-visibility:hidden}
+.book__cover{background:var(--red);border-left:clamp(8px,1.2vw,18px) solid #C40000}
+/* the four strokes at their true places in the mark (497 × 488) */
+.book__cover .stroke{position:absolute;fill:#fff;--k:calc(80%/375)}
+.book__cover .stroke--tick{left:10%;top:28%;width:calc(202*var(--k))}
+.book__cover .stroke--w{left:calc(10% + 90*var(--k));top:calc(28% + 25%);width:calc(119*var(--k))}
+.book__cover .stroke--a{left:calc(10% + 172*var(--k));top:calc(28% + 25%);width:calc(119*var(--k))}
+.book__cover .stroke--y{left:calc(10% + 152*var(--k));top:calc(28% + 25.6%);width:calc(227*var(--k))}
+.book__inside{background:var(--grey);transform:rotateY(180deg)}
+.book__inside .book__page{height:100%;aspect-ratio:auto}
+@media (max-width:899px){
+  .opening__view{grid-template-columns:minmax(0,1fr);align-content:center;gap:2.5rem;padding-block:1.5rem 4rem}
+  .book{margin-inline:calc(var(--gutter)*-.4)}
+  .book__page{aspect-ratio:5/8}
+  .book__page figcaption{min-height:5em}
+}
+
+/* Filters */
+.filters{position:sticky;top:0;z-index:30;background:var(--white);border-bottom:1px solid var(--line);transition:top var(--d-2) var(--e-out),transform var(--d-2) var(--e-out)}
+body:has(.site-head:not(.is-away)) .filters{top:var(--head-h)}
+body:has(.site-head.is-away) .filters.is-stuck:not(:focus-within){transform:translateY(-101%)}
+.filters__row{display:flex;flex-wrap:wrap;gap:0 1.75rem;padding-block:.35rem}
+.filter{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:500 1rem/1 var(--f-body);cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent;border-top:3px solid transparent}
+.filter .mono{color:var(--text-2)}
+.filter:hover{border-bottom-color:var(--line)}
+.filter[aria-pressed=true]{color:var(--blue);border-bottom-color:var(--blue)} .filter[aria-pressed=true] .mono{color:inherit}
+.filter.is-none{color:var(--text-2)}
+@media (max-width:899px){.filters__row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;scroll-padding-inline:var(--gutter);gap:0 1.4rem}}
+.album{background:var(--white)}
+.album__count{font-size:var(--t-small);color:var(--text-2);padding-block:.75rem;min-height:2.9rem}
+.album__count:empty{visibility:hidden}
+.album__empty{padding-block:3rem 6rem}
+.album__empty-line{font:600 var(--t-2)/1.1 var(--f-display);letter-spacing:-.03em;max-width:18ch;margin-bottom:2rem}
+html[lang=ta] .album__empty-line{line-height:1.35;letter-spacing:0}
+
+/* Years and events */
+.year{padding-block:var(--section);overflow:clip}
+.year__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem 3rem;margin-bottom:clamp(2.5rem,5vw,5rem)}
+.year__head h2{white-space:nowrap}.year__head .lede{max-width:28ch}
+.event+.event{margin-top:clamp(4rem,8vw,8rem)}
+.event__head{margin-bottom:1.5rem}.event__head h3{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.25rem);letter-spacing:-.02em}
+.event__head p{margin-top:.4rem;max-width:46ch}
+
+.spread{list-style:none;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1.5rem,2.6vw,2.75rem) clamp(1rem,2vw,2rem);align-items:start}
+.shot{grid-column:span var(--c);margin-top:var(--d,0)}
+.shot[style*="--o"]{grid-column:var(--o)/span var(--c)}
+.shot a{display:block;color:inherit;text-decoration:none}
+.shot .photo{margin:0}
+.shot img{aspect-ratio:var(--r);background:var(--line);transition:filter var(--d-1)}
+.shot a:hover figcaption{text-decoration:underline;text-underline-offset:.2em}
+.shot a:hover img{filter:brightness(1.07)}
+.shot--bleed{margin-inline:calc(50% - 50vw)}.shot--bleed img{max-height:88svh}
+.shot--bleed figcaption{padding-inline:max(var(--gutter),calc(50vw - 45rem + var(--gutter)))}
+.spread--strip{gap:.5rem;margin-inline:calc(var(--gutter)*-1);padding-inline:.5rem}
+.spread--strip figcaption{padding-left:.25rem}
+@media (min-width:900px){
+  .event:has(.spread--beside){display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:2rem;align-items:end}
+  .event:has(.spread--beside) .event__head{margin:0 0 2.5rem}
+  .spread--beside .shot{grid-column:1/-1}
+}
+@media (max-width:899px){
+  .spread{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shot,.shot[style*="--o"]{grid-column:1/-1;margin-top:0}
+  .shot--half,.shot--half[style*="--o"]{grid-column:auto}
+  .shot--bleed{margin-inline:calc(var(--gutter)*-1)}.shot--bleed img{aspect-ratio:4/3}
+}
+/* One category: the same pictures, uncropped, in justified rows */
+.is-filtered .spread{display:flex;flex-wrap:wrap;gap:1.5rem clamp(.75rem,1.2vw,1.25rem);margin-inline:0;padding-inline:0}
+.is-filtered .shot{flex:var(--ar) 1 calc(var(--ar)*15rem);max-width:min(100%,calc(var(--ar)*27rem));margin:0}
+.is-filtered .shot img{aspect-ratio:var(--ar);max-height:none}
+.is-filtered .shot--bleed figcaption{padding-inline:0}
+.is-filtered .year__head .lede{display:none}
+.is-filtered .year__head h2{font-size:var(--t-1)}
+
+/* Share pictures, and permission */
+.care__grid{display:grid;gap:clamp(2rem,4vw,4rem);grid-template-columns:minmax(0,1fr)}
+.care__note{border-top:2px solid var(--ink);padding-top:clamp(2rem,4vw,4rem);max-width:60rem}
+.care__note p{max-width:56ch}.care__note .cluster{margin-top:1.5rem}
+
+/* Viewer */
+.viewer{width:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;overflow:hidden}
+.viewer[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.viewer::backdrop{background:var(--night)}
+.viewer__pic{display:grid;place-items:center;min-height:0;padding:clamp(.5rem,2vw,1.5rem) clamp(0rem,2vw,1.5rem) 0;touch-action:pan-y pinch-zoom;user-select:none}
+.viewer__pic img{width:100%;height:100%;min-height:0;object-fit:contain;-webkit-user-drag:none}
+.viewer__bar{display:flex;align-items:center;gap:.6rem;padding:.9rem clamp(1rem,2vw,1.5rem) max(.9rem,env(safe-area-inset-bottom))}
+.viewer__cap{margin-right:auto;line-height:1.4}.viewer__cap .muted{display:block;font-size:var(--t-small)}
+.viewer__pos{white-space:nowrap;margin-right:.5rem}
+.viewer__btn{display:grid;place-items:center;width:3rem;height:3rem;flex:none;border:1.5px solid var(--line);border-radius:var(--r);background:none;cursor:pointer;font-size:1.05rem}
+.viewer__btn:hover{background:#fff;color:var(--ink)}
+@media (max-width:599px){.viewer__bar{flex-wrap:wrap}.viewer__cap{width:100%;min-height:4.4em}.viewer__pos{margin-right:auto}}
+
+/* Same-page transitions only (class set by album.js) */
+.vt .filters{view-transition-name:album-filters}.vt .site-head{view-transition-name:album-head}.vt .apply{view-transition-name:album-apply}
+.vt::view-transition-group(*){animation-duration:.5s;animation-timing-function:var(--e-out)}
+/* Filtered view: pictures should be on the first screen */
+.is-filtered .year{padding-block:clamp(1.5rem,2.5vw,2.5rem) clamp(2.5rem,4vw,4rem)}
+.is-filtered .year__head{margin-bottom:1.25rem}
+.is-filtered .event__head p{display:none}
+.is-filtered .event:has(.spread--beside){display:block}.is-filtered .event:has(.spread--beside) .event__head{margin-bottom:1.5rem}
+.opening__years{margin-top:var(--s-5)}.year__head h2{scroll-margin-top:calc(var(--head-h) + 5rem)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}

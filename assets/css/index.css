@@ -1,0 +1,42 @@
+/* Home: film first (base.css .opener and .reel), then the whole student, the class chooser, the facts. */
+.whole__in{min-height:100svh;display:grid;align-content:center;gap:2rem;padding-block:calc(var(--head-h) + 1.5rem) 3rem}
+.whole h2{font-size:var(--t-1);max-width:11ch}html[lang=ta] .whole h2{font-size:var(--t-2);max-width:18ch}
+.whole__list{font:600 var(--t-3)/1.25 var(--f-display);letter-spacing:-.015em;display:grid;gap:.35em}
+.whole__art{width:min(100%,30rem)}.whole__art .c-blue{fill:#0000FF}.whole__art .c-red{fill:#FF0000}
+@media (min-width:900px){.whole__in{grid-template-columns:repeat(12,1fr);align-items:end}.whole h2,.whole__list{grid-column:1/7}.whole__art{grid-column:7/13;grid-row:1/3}}
+
+.pick__row{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-block:var(--s-6)}
+.pick__btn{min-height:3rem;min-width:3.5rem;padding:.4rem 1rem;border:2px solid var(--input);border-radius:var(--r);background:transparent;font:600 1rem/1.2 var(--f-display);cursor:pointer}
+.pick__btn:hover{border-color:var(--accent)}.pick__btn[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#0D1A17}
+.pick__view{display:grid;gap:var(--s-6);margin-top:var(--s-6)}
+.pick__stage{display:grid;overflow:clip}.pick__stage .clip__move{aspect-ratio:16/10}.pick__stage figcaption{padding:.6rem var(--s-5) 0}
+.pick__text{padding:var(--s-6) var(--s-5);display:grid;gap:var(--s-4);align-content:center}.pick__text h3{font-size:var(--t-2)}.pick__text p{font-size:var(--t-lede)}.pick__more{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:900px){.pick__stage{grid-template-columns:1.4fr 1fr}.pick__text{padding:var(--s-7)}.pick__stage figcaption{padding-bottom:.6rem}}
+@media (prefers-reduced-motion:no-preference){.pick__view .pick__stage{animation:pick .5s var(--e-out)}@keyframes pick{from{clip-path:inset(0 100% 0 0)}}}
+
+.close__lines{font-size:min(var(--t-hero),13svh);line-height:1;letter-spacing:-.045em}.close__lines span{display:block}
+html[lang=ta] .close__lines{line-height:1.25;letter-spacing:0;font-size:var(--t-1)}
+.close__in{display:grid;gap:clamp(2.5rem,6vw,5rem)}
+.close__ask .cluster{margin-top:var(--s-5)}
+@media (min-width:900px){.close__ask{display:flex;gap:3rem;align-items:center}.close__ask .cluster{margin:0}}
+
+/* Brand introduction: built by index-intro.js. The cover only stops a flash before the script starts, and lifts by itself. */
+html.intro-wait::before{content:"";position:fixed;inset:0;z-index:90;background:var(--paper);animation:lift 0s 4s forwards}
+@keyframes lift{to{visibility:hidden}}
+.intro{position:fixed;inset:0;z-index:91;overflow:hidden;outline:none}
+.intro__bg{position:absolute;inset:0;background:var(--paper)}
+.intro__id{position:absolute;left:50%;top:50%;width:min(74vmin,30rem);aspect-ratio:497/488;margin:calc(min(74vmin,30rem)*-.5) 0 0 calc(min(74vmin,30rem)*-.5);transform-origin:0 0}
+.intro__id svg{width:100%;height:100%;overflow:visible}
+.intro__name{position:absolute;top:50%;font:700 clamp(1.75rem,5.4vw,5.25rem)/1 var(--f-display);letter-spacing:-.035em;color:var(--ink);white-space:nowrap}
+.intro__name span{display:block;font-weight:500;font-size:.58em;margin-top:.12em;letter-spacing:-.02em}
+.intro__skip{position:absolute;right:var(--gutter);bottom:1.5rem;min-height:44px;padding:0 1.25rem;border:2px solid var(--ink);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 1rem/1 var(--f-display);cursor:pointer}
+.intro__skip:hover{background:var(--ink);color:#fff}
+/* The school in brief: real pictures and plain facts after the 3D story */
+.brief__grid{display:grid;gap:var(--s-7) var(--s-8);align-items:center}
+.brief__pics{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-4)}.brief__pics .photo:first-child{grid-column:1/-1}
+.brief__pics .photo img{width:100%;aspect-ratio:4/3;object-fit:cover}.brief__pics .photo:first-child img{aspect-ratio:16/9}
+.brief__list{margin-block:var(--s-6)}
+.brief__list>div{position:relative;display:grid;grid-template-columns:8.5rem 1fr;gap:var(--s-4);align-items:baseline;padding-block:var(--s-4);border-top:1px solid var(--line)}
+.brief__list dt{color:var(--text-2);font-size:var(--t-small)}.brief__list dd{font:600 var(--t-3)/1.25 var(--f-display);letter-spacing:-.015em}
+@media (min-width:900px){.brief__grid{grid-template-columns:1.15fr 1fr}}
+.brief__list>div::before{content:"";position:absolute;inset:-1px 0 auto;height:3px;background:var(--blue);transform:scaleX(var(--on,1));transform-origin:left}

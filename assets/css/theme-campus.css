@@ -1,0 +1,86 @@
+/* Campus: the second look. Colours sampled from the school's own footage (building green, red earth, uniform plum, bus yellow),
+   full-screen photographs, with every section coloured from its own picture. Every rule sits under
+   html[data-theme=campus], so the classic look cannot change. */
+html[data-theme=campus]{
+  --blue:#FFC53D;--blue-deep:#FFB52E;--blue-soft:#2C5A4D;--blue-line:#E9C79A;
+  --red:#FF7657;--red-ink:#FFA38C;--red-soft:#5A2A1C;
+  --ink:#FFF3DC;--night:#0D1A17;--paper:#17382F;--grey:#3B2140;--white:#234A3F;
+  --text-2:#E6D9C2;--line:rgb(255 243 220/.28);--input:#C9BC9F;
+}
+html[data-theme=campus] [data-tone]{--text:#FFF3DC;--text-2:#E6D9C2;--line:rgb(255 243 220/.28);--input:#C9BC9F;--link:#FFD675;--accent:#FFC53D;--focus:#FFD675}
+html[data-theme=campus] [data-tone=paper]{--bg:#17382F}
+html[data-theme=campus] [data-tone=white]{--bg:#4A2418}
+html[data-theme=campus] [data-tone=grey]{--bg:#3B2140}
+html[data-theme=campus] [data-tone=blue]{--bg:#0B4F43}
+html[data-theme=campus] [data-tone=night]{--bg:#0D1A17}
+html[data-theme=campus] [data-tone=ink]{--bg:#2A1530}
+html[data-theme=campus] [data-tone=red]{--bg:#7F3219}
+html[data-theme=campus] .btn:hover{background:#FFF3DC;border-color:#FFF3DC;color:#0D1A17}
+html[data-theme=campus] :is([data-tone=blue],[data-tone=night],[data-tone=ink],[data-tone=red]) .stroke{fill:#FFC53D}
+html[data-theme=campus] .skip{background:#0D1A17}
+html[data-theme=campus] .apply:hover{background:#0D1A17}
+html[data-theme=campus] .menu{background:#0B4F43}
+html[data-theme=campus] .site-head{background:rgb(13 26 23/.95)}
+
+/* surfaces that were white paper */
+html[data-theme=campus] :is(.album__count,.album__empty,.filters,.ac-walk__card,.walk__card,.play,.book__page){--text-2:#E6D9C2;--line:rgb(255 243 220/.28)}
+html[data-theme=campus] :is(.play,.finish,.live .together__text,.book__page,.ab-plate--blue){background:#234A3F}
+html[data-theme=campus] :is(.scope__labels li){background:#4A2418}
+html[data-theme=campus] .finish{background:#4A2418}
+html[data-theme=campus] .classes a:hover{color:#0D1A17}
+html[data-theme=campus] .viewer__btn:hover{color:#0D1A17}
+html[data-theme=campus] .field :is(input,select,textarea){background:#17382F;color-scheme:dark}
+html[data-theme=campus] .ie-moves .ie-studies__fig{background:#0B4F43}
+html[data-theme=campus] .ab-plate--red{background:#FFC53D}
+html[data-theme=campus] .copybook path:first-child{stroke:#FF7657}
+
+html[data-theme=campus] .ab-plate--white{background:#DDA469}
+html[data-theme=campus] .ie-juz i::after{background:#FFC53D}
+html[data-theme=campus] .ie-hero .stage__poster rect:first-of-type{fill:#D9773A}
+
+/* the mark itself keeps its own blue and red, so it always stands on something light enough to show them */
+html[data-theme=campus] .whole{--bg:#DDA469;--text:#1C0F08;--text-2:#3B2414;--link:#1C0F08;--accent:#1C0F08;--focus:#1C0F08}
+html[data-theme=campus].intro-wait::before{background:#DDA469}
+html[data-theme=campus] .intro{--paper:#DDA469;--ink:#1C0F08}
+
+/* Grounds and vistas: real photographs that stay still while the page moves over them, like looking out of a window */
+html[data-theme=campus] :is(.ground,.vista){display:block}
+html[data-theme=campus] .ground{position:absolute;inset:0;clip-path:inset(0)}
+html[data-theme=campus] .vista{position:relative;height:135vh;height:135svh;clip-path:inset(0)}
+html[data-theme=campus] :is(.ground,.vista .photo) img,html[data-theme=campus] .ground::after{position:fixed;left:0;top:0;width:100vw;height:100vh;height:100lvh;max-width:none;object-fit:cover;will-change:transform} /* own layer: otherwise repainted on every scroll step */
+html[data-theme=campus] .ground::after{content:"";background:linear-gradient(90deg,var(--bg) 0 34%,transparent 74%)}
+html[data-theme=campus] :is(.ground,.vista) figcaption{position:absolute;z-index:1;left:0;bottom:0;padding:.9rem var(--gutter);max-width:calc(100% - 11rem);background:#0D1A17;color:#FFF3DC}
+html[data-theme=campus] .whole{background:#DDA469 url(../img/campus-sand.webp) 0 0/32rem}
+html[data-theme=campus] .vista figcaption{font:600 var(--t-3)/1.3 var(--f-display);padding-block:1.4rem}
+
+/* heroes that had a picture beside the words now stand inside it */
+@media (min-width:900px){
+  html[data-theme=campus] :is(.ab-hero,.ac-hero,.ls-hero,.adm-hero){position:relative;isolation:isolate;margin-top:calc(var(--head-h)*-1);padding-top:var(--head-h);min-height:100svh;display:grid;align-content:center;grid-template-columns:minmax(0,1fr)}
+  html[data-theme=campus] :is(.ab-hero__photo,.ac-hero__pic,.ls-hero__photo,.adm-hero__photo){position:absolute;inset:0;z-index:-1;margin:0;height:100%}
+  html[data-theme=campus] :is(.ab-hero__photo,.ac-hero__pic,.ls-hero__photo,.adm-hero__photo) img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+  html[data-theme=campus] .ac-hero__pic .photo{position:absolute;inset:0;display:block}
+  html[data-theme=campus] :is(.ab-hero,.ac-hero,.ls-hero,.adm-hero)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,var(--bg) 0 42%,transparent 82%)}
+  html[data-theme=campus] :is(.ab-hero,.ac-hero,.ls-hero,.adm-hero) figcaption{position:absolute;right:0;bottom:6rem;padding:.6rem 1.25rem;background:#0D1A17;color:#FFF3DC}
+  html[data-theme=campus] :is(.ab-hero__text,.adm-hero__text,.ac-hero__text){max-width:46rem}
+  html[data-theme=campus] .ac-hero__pic{display:none} /* the ground takes its place */
+  html[data-theme=campus] .ac-hero .ground{z-index:-1}
+  html[data-theme=campus] .ac-hero::after{content:none}
+  html[data-theme=campus] .ac-hero .ground figcaption{right:auto;bottom:0;padding:.6rem var(--gutter)}
+  html[data-theme=campus] .adm-hero__photo{left:36%} /* the children stand at the left of this picture */
+  html[data-theme=campus] .adm-hero__photo img{object-position:0 50%}
+  html[data-theme=campus] .adm-hero::after{background:linear-gradient(90deg,var(--bg) 0 38%,transparent 62%)}
+  html[data-theme=campus] .adm-facts{background:var(--bg);padding-inline:var(--s-5);margin-inline:calc(var(--s-5)*-1);max-width:36rem;grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px) and (max-width:1219px){html[data-theme=campus] .adm-hero::after{background:linear-gradient(90deg,var(--bg) 0 54%,transparent 78%)}}
+@media (max-width:899px){
+  html[data-theme=campus] .ac-hero .ground{display:none}
+  html[data-theme=campus] .ground::after{background:linear-gradient(180deg,var(--bg) 0 46%,transparent 74%)}
+  html[data-theme=campus] .vista{height:115svh}
+  html[data-theme=campus] :is(.ab-hero__photo,.ls-hero__photo,.adm-hero__photo){margin-inline:calc(var(--gutter)*-1)}
+  html[data-theme=campus] :is(.ab-hero__photo,.ls-hero__photo,.adm-hero__photo) figcaption{padding-inline:var(--gutter)}
+  html[data-theme=campus] :is(.ab-hero__photo,.ls-hero__photo,.adm-hero__photo,.ac-hero__pic) img{-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%);height:58svh;aspect-ratio:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  html[data-theme=campus] :is(.ground,.vista .photo) img,html[data-theme=campus] .ground::after{position:absolute;width:100%;height:100%;max-height:100vh}
+  html[data-theme=campus] .vista{height:100svh}
+}

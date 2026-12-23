@@ -1,0 +1,2 @@
+.nf{min-height:calc(100svh - var(--head-h));display:grid;align-items:center;padding-block:var(--s-7)}
+.nf h1{max-width:9ch}.nf .stack{--stack:var(--s-5)}.nf p a:not(.btn){display:inline-block;padding-block:.6rem}
